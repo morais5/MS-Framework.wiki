@@ -1,0 +1,8 @@
+**_Installation_**
+
+* [Program](https://github.com/morais5/QBCore-Morais/wiki/Program-installation)
+* [Server](https://github.com/morais5/QBCore-Morais/wiki/Installation)
+
+**_Questions_**
+
+* [Staff Permissions](https://github.com/morais5/QBCore-Morais/wiki/Staff-position)
