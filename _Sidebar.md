@@ -5,4 +5,4 @@
 
 **_Questions_**
 
-* [Staff Permissions](https://github.com/morais5/QBCore-Morais/wiki/Staff-position)
+* [Staff Permissions](https://github.com/morais5/QBCore-Morais/wiki/Staff-Permissions)
