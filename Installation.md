@@ -1,5 +1,5 @@
 1. Create a folder called FXServer.
-2. Install the latest artifacts update.
+2. Install the latest [artifacts](https://runtime.fivem.net/artifacts/fivem/build_server_windows/master/) update.
 3. Put all the files inside the FXServer folder.
 4. Download ```QBCore-Morais```.
 5. Drag the ```server-data``` folder to the FXServer.
