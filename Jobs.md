@@ -1,0 +1,1 @@
+To change a job or change salaries, go to ```qbcore/shared.lua```
