@@ -7,3 +7,4 @@
 
 * [Staff Permissions](https://github.com/morais5/QBCore-Morais/wiki/Staff-Permissions)
 * [Jobs](https://github.com/morais5/QBCore-Morais/wiki/Jobs)
+* [Police Chief](https://github.com/morais5/QBCore-Morais/wiki/Police-Chief)
