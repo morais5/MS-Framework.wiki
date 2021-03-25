@@ -1,1 +1,1 @@
-t
+To change the density of the npcs go to  ```qb-smallresources/client/density.lua```
