@@ -5,5 +5,3 @@
 ![](https://i.imgur.com/zcnScr4.png)
 
 5. After putting restart or server
-
-To get the ```steam hex enter``` [Here](http://www.vacbanned.com/)
