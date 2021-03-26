@@ -4,4 +4,4 @@
 4. Edit the ```Start.cmd``` and change your directory.
 5. Put ```qbus.sql``` inside mysql.
 
-| NOTE: If you have any problem with the installation or framework itself, let me know in [Issues](https://github.com/morais5/QBCore-Morais/issues)
+|⚠️ NOTE: If you have any problem with the installation or framework itself, let me know in [Issues](https://github.com/morais5/QBCore-Morais/issues)
