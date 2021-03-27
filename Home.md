@@ -1,1 +1,1 @@
-Welcome to the QBCore-Moraiswiki!
+Welcome to the QBCore-Morais wiki!
