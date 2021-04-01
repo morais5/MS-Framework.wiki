@@ -9,3 +9,4 @@
 * [Jobs](https://github.com/morais5/QBCore-Morais/wiki/Jobs)
 * [Police Chief](https://github.com/morais5/QBCore-Morais/wiki/Police-Chief)
 * [Density of npcs](https://github.com/morais5/QBCore-Morais/wiki/Density-of-npcs)
+* [Change Job Salaries](https://github.com/Morais-Scripts/QBCore-Morais/wiki/Change-job-salaries)
