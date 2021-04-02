@@ -1,4 +1,4 @@
-To change the salaries just go to ```qb-core > shared.lua```
+To change the salaries just go to ```ms-core > shared.lua```
 
 And just search for **payment**
 
