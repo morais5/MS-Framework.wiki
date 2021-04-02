@@ -1,1 +1,1 @@
-Welcome to the QBCore-Morais wiki!
+Welcome to the MS-Framework wiki!
